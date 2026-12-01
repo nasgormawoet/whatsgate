@@ -14,9 +14,5 @@
     "express": "^5.2.1",
     "pino": "^10.3.1",
     "qrcode": "^1.5.4"
-  },
-  "allowScripts": {
-    "@whiskeysockets/baileys@7.0.0-rc14": true,
-    "protobufjs@7.6.6": true
   }
 }
