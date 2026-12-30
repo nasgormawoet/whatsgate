@@ -1,16 +1,36 @@
+# Dependencies
+node_modules/
+vendor/
+
+# WhatsApp Baileys session storage (JSON legacy, backup & SQLite)
+auth_info_baileys/
+auth_info_baileys.*/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Environment variables
 .env
 .env.*
 !.env.example
 
-*.log
-.DS_Store
-Thumbs.db
-
+# IDE / Editor
 .idea/
 .vscode/
 
-node_modules/
-vendor/
-
+# Cache, temp, logs & OS files
 .cache/
 .tmp/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
